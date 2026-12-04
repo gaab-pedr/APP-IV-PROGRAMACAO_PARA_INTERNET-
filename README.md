@@ -11,6 +11,7 @@ Projeto de extensão (Programação para Internet, FATEC Tatuí) em parceria com
 - `app.js`: filtro, busca, ordenação, sacola, subtotal e formulário
 - `img/`: fotos dos produtos (informar o caminho em `produtos.js`)
 
+
 ## Limitações da versão 1
 Sem pagamento, frete ou estoque. O formulário confirma na tela, mas não envia e-mail: a evolução prevista é integrar ao WhatsApp oficial da empresa.
 
